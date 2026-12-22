@@ -4,3 +4,8 @@ target/
 dbt_packages/
 __pycache__/
 .ipynb_checkpoints/
+
+logs/
+.user.yml
+profiles.yml
+

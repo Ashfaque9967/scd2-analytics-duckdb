@@ -1,0 +1,13 @@
+name: 'scd2_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'scd2_duckdb'
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+seed-paths: ["seeds"]
+
+models:
+  scd2_analytics:
+    +materialized: view
